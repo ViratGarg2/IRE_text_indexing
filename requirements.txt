@@ -1,0 +1,11 @@
+# Core requirements
+# Basic scientific computing (usually pre-installed or easy to install)
+
+# Optional requirements for enhanced functionality:
+# matplotlib>=3.5.0  # For plotting benchmarks
+# redis>=4.0.0       # For Redis datastore
+# rocksdb>=0.8.0     # For RocksDB datastore
+# pandas>=1.3.0      # For data analysis in benchmarks
+
+# Note: The system will work with basic Python libraries if optional packages are not installed
+# Core functionality only requires: json, pickle, sqlite3, pathlib, collections, re, math, time, os

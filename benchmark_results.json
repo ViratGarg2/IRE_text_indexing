@@ -1,0 +1,74 @@
+{
+  "BOOLEAN_CUSTOM_NONE_TERMatat_Null": {
+    "index_creation_time": 2.45792818069458,
+    "avg_query_time": 0.016706562042236327,
+    "avg_results_count": 90.6,
+    "total_documents": 300,
+    "vocabulary_size": 56984,
+    "config_description": "Plot.C x=1 - BOOLEAN indexing"
+  },
+  "WORDCOUNT_CUSTOM_NONE_TERMatat_Null": {
+    "index_creation_time": 2.6062510013580322,
+    "avg_query_time": 0.017498230934143065,
+    "avg_results_count": 90.6,
+    "total_documents": 300,
+    "vocabulary_size": 56984,
+    "config_description": "Plot.C x=2 - WORDCOUNT indexing"
+  },
+  "TFIDF_CUSTOM_NONE_TERMatat_Null": {
+    "index_creation_time": 2.4511663913726807,
+    "avg_query_time": 0.018024110794067384,
+    "avg_results_count": 90.6,
+    "total_documents": 300,
+    "vocabulary_size": 56984,
+    "config_description": "Plot.AC q=TERMatat - TERMatat query processing"
+  },
+  "TFIDF_DB1_NONE_TERMatat_Null": {
+    "index_creation_time": 4.653540134429932,
+    "avg_query_time": 0.01683363914489746,
+    "avg_results_count": 90.6,
+    "total_documents": 300,
+    "vocabulary_size": 56984,
+    "config_description": "Plot.A y=2 - DB1 datastore"
+  },
+  "TFIDF_CUSTOM_CODE_TERMatat_Null": {
+    "index_creation_time": 3.1969857215881348,
+    "avg_query_time": 0.017601323127746583,
+    "avg_results_count": 90.6,
+    "total_documents": 300,
+    "vocabulary_size": 56984,
+    "config_description": "Plot.AB z=2 - CODE compression"
+  },
+  "TFIDF_CUSTOM_NONE_DOCatat_Null": {
+    "index_creation_time": 2.4729158878326416,
+    "avg_query_time": 0.07338426113128663,
+    "avg_results_count": 90.6,
+    "total_documents": 300,
+    "vocabulary_size": 56984,
+    "config_description": "Plot.AC q=DOCatat - DOCatat query processing"
+  },
+  "TFIDF_CUSTOM_NONE_TERMatat_Skipping": {
+    "index_creation_time": 4.124705076217651,
+    "avg_query_time": 0.0006528854370117188,
+    "avg_results_count": 90.6,
+    "total_documents": 300,
+    "vocabulary_size": 56984,
+    "config_description": "Plot.A i=Skipping optimization"
+  },
+  "TFIDF_CUSTOM_NONE_TERMatat_Thresholding": {
+    "index_creation_time": 2.4717156887054443,
+    "avg_query_time": 0.017730307579040528,
+    "avg_results_count": 39.6,
+    "total_documents": 300,
+    "vocabulary_size": 56984,
+    "config_description": "Plot.A i=Thresholding optimization"
+  },
+  "TFIDF_CUSTOM_NONE_TERMatat_EarlyStopping": {
+    "index_creation_time": 2.603221893310547,
+    "avg_query_time": 0.01813685894012451,
+    "avg_results_count": 90.6,
+    "total_documents": 300,
+    "vocabulary_size": 56984,
+    "config_description": "Plot.A i=EarlyStopping optimization"
+  }
+}
